@@ -1,0 +1,919 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Louis Vuitton Web, Louis Vuitton Web Fallback, Helvetica Neue, Helvetica, Arial, sans-serif;;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+    
+}
+body{
+   overflow-x: hidden;
+}
+#main{
+    background-color: black;
+    width: 100%;
+    height:93%;
+    position: relative;
+}
+#nav{
+    background-color: transparent;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    position: relative;
+    z-index: 9;
+    position: fixed;
+}
+#navleft{
+    display: flex;
+    gap: 20px;
+    padding-top: 40px;
+    padding-left: 40px;   
+    color: white;
+    
+    
+}
+.img {
+    font-size: 16px;
+    
+}
+
+#navmid h1{
+    position: absolute;
+    right: 40%;
+    top: 30%;
+    color: white;
+    font-weight: 400;
+    letter-spacing: 2px;
+   
+}
+#navright{
+    position: absolute;
+    display: flex;
+    right: 20px;
+    top:39%;
+    gap: 20px;
+    color: white;
+}
+#call{
+    font-size: 18px;
+}
+.ri-heart-line{
+    font-size: 20px;
+}
+.ri-user-line{
+    font-size: 20px;
+}
+#image{
+    position: absolute;
+   width: 100%;
+    height: 100%; 
+    object-fit: cover;
+   
+  
+}
+#down{
+  position: absolute;
+  top:81%;
+  color: white;
+  left: 36%;
+  background-color:transparent;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#wom{
+text-align: center;
+
+font-weight:200;
+
+}
+#mono{
+    text-align: center;
+    font-weight: 200;
+}
+#anch{
+    display: flex;
+    gap: 40px;
+   
+}
+#exp{
+    color: white;
+    
+}
+#dis{
+    color: white;
+}
+/* #nav:hover{
+    background-color: white;
+    color: black;
+} */
+ #m{
+    
+    height: 120px;
+    width: 100%;
+    position: relative;
+ }
+ #m #ma{
+position: absolute;
+top:35%;
+left: 30%;
+text-align: center;
+
+ }
+ #ma h1{
+    font-weight:400;
+   
+ }
+ #top{
+    display: flex;
+    gap: 20px;
+    flex-wrap:wrap;
+     }
+ #image1{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image2{
+    height: 320px;
+    width: 270px;
+ }
+ #ancher{
+    color:black;
+    padding-left: 65px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+#image3{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image4{
+    height: 320px;
+    width: 270px;
+ }
+ #anchers{
+    color:black;
+   
+  text-decoration: none;
+  font-size: 14px;
+ }
+#image5{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image6{
+    height: 320px;
+    width: 270px;
+ }
+ #ancherss{
+    color:black;
+    padding-left: 65px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+#image7{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image8{
+    height: 320px;
+    width: 270px;
+ }
+ #anchersss{
+    color:black;
+    padding-left: 85px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+ #image9{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image10{
+    height: 320px;
+    width: 270px;
+ }
+ #ancherssss{
+    color:black;
+    padding-left: 65px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+ #image11{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image12{
+    height: 320px;
+    width: 270px;
+ }
+ #anchersssss{
+    color:black;
+    padding-left: 30px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+ #image13{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image14{
+    height: 320px;
+    width: 270px;
+ }
+ #ancherssssss{
+    color:black;
+    padding-left: 65px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+ #image15{
+   
+    display: flex;
+   flex-direction: column;
+   gap:30px; 
+    /* padding-left:20px; */
+   padding-top: px;
+   padding-left: 60px; 
+   margin-top: 20px;     
+ }
+ #image16{
+    height: 320px;
+    width: 270px;
+ }
+ #anchersssssss{
+    color:black;
+    padding-left: 65px; 
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+ }
+ #vid{
+     
+    width: 100%;
+    
+    margin-top: 100px;
+ }
+ video{
+    width: 100%;
+    
+ }
+ #valentine{
+   
+    width: 100%;
+    height: 100px;
+    position: relative;
+ }
+ #valentine h1{
+    position: absolute;
+    left: 40%;
+    top: 50%;
+    font-weight: 400;
+
+ }
+ #medium{
+    display: flex;
+    gap: 10px;
+    margin-left:100px;
+ }
+ #gucci1{
+    width: 300px;
+    height: 360Px;
+    background-color: rgb(237,237,236);
+    
+   /* margin-left: 85px; */
+   margin-top: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+   position: relative;
+ }
+ #guuci2{
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+ }
+ #lap{
+color: black;
+text-decoration: none;
+padding-top: 70px;
+font-weight: 400;
+font-size: 13px;
+ }
+ #manish{
+    font-weight: 100;
+    font-size: 12px;
+ }
+
+ .ri-heart-2-line{
+ padding-left: 270px;
+ position: absolute;
+ top: 5%;
+ 
+ }
+ #her{
+    
+    height: 100px;
+    width: 100%;
+    margin-top: 80px;
+    position: relative;
+
+ }
+ #her #gf{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    height: 50px;
+    width:120px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 400;
+    background-color: white;
+    border: none;
+    border: 1px solid black;
+ }
+ #her #bf{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    height: 50px;
+    width:120px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 400;
+    background-color: white;
+    border: none;
+     border: 1px solid black;
+ }
+ #her #bf:hover{
+    border: 2px solid black;
+ }
+ #her #gf:hover{
+    border: 2px solid black;
+ }
+ #man{
+    margin-top: 100px;
+ }
+ #man #man1{
+    height: 850px;
+    width: 100%;
+    object-fit: cover;
+    
+ }
+ #mob{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 50px;
+    padding-left: 600px;
+ }
+ #mob #adi{
+    padding-left:130px;
+    font-size: 12px;
+    font-weight: 390;
+ }
+ #mob #sale{
+    font-size:30px;
+    font-weight: 400;
+
+ }
+ #summer{
+    width: 300px;
+    height: 360Px;
+    background-color: rgb(237,237,236);
+    
+   /* margin-left: 85px; */
+   margin-top: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+   position: relative;
+ }
+ #summer1{
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+ }
+ #summer2{
+color: black;
+text-decoration: none;
+padding-top: 70px;
+font-weight: 400;
+font-size: 13px;
+ }
+ #summer3{
+    font-weight: 100;
+    font-size: 12px;
+ }
+
+ .ri-heart-2-line{
+ padding-left: 270px;
+ position: absolute;
+ top: 5%;
+ 
+ }
+ #collection{
+    height: 200px;
+    width: 100%;
+    
+    margin-top: 80px;
+    position: relative;
+ }
+ #collection1{
+    position: absolute;
+    top: 22%;
+    left: 43%;
+    height: 50px;
+    width:220px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 400;
+    background-color: white;
+    border: none;
+     border: 1px solid black;
+     color: black;
+
+ }
+ #collection #collection1:hover{
+    border: 2px solid black;
+    
+ }
+ #vid1{
+     
+    width: 100%;
+    
+   margin-top: 20px; 
+ }
+ #vid2{
+    height: 800px;
+    object-position: top;
+    width: 100%;
+    object-fit: cover;
+ }
+ #trunk{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 50px;
+    padding-left: 600px;
+ }
+ #trunk #trunk1{
+    padding-left:75px;
+    font-size: 12px;
+    font-weight: 390;
+ }
+ #trunk #trunk2{
+    font-size:30px;
+    font-weight: 400;
+ }
+ #ayush{
+    width: 300px;
+    height: 360Px;
+    background-color: rgb(237,237,236);
+    
+   /* margin-left: 85px; */
+   margin-top: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   position: relative;
+ }
+ #ayush1{
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+ }
+ #ayush2{
+color: black;
+text-decoration: none;
+padding-top: 50px;
+font-weight: 400;
+font-size: 13px;
+ }
+ #ayush3{
+    font-weight: 100;
+    font-size: 12px;
+ }
+
+ .ri-heart-2-line{
+ padding-left: 270px;
+ position: absolute;
+ top: 5%;
+ 
+ }
+ #ayush4{
+    width: 300px;
+    height: 360Px;
+    background-color: rgb(237,237,236);
+    
+   /* margin-left: 85px; */
+   margin-top: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   position: relative;
+ }
+ #ayush5{
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+ }
+ #ayush6{
+color: black;
+text-decoration: none;
+padding-top: 50px;
+font-weight: 400;
+font-size: 13px;
+ }
+ #ayush7{
+    font-weight: 100;
+    font-size: 12px;
+    margin-top: -13px;
+ }
+
+ .ri-heart-2-line{
+ padding-left: 270px;
+ position: absolute;
+ top: 5%;
+ 
+ }
+ #collection2{
+    height: 200px;
+    width: 100%;
+    
+    margin-top: 80px;
+    position: relative;
+ }
+ #collection3{
+    position: absolute;
+    top: 22%;
+    left: 43%;
+    height: 50px;
+    width:220px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 400;
+    background-color: white;
+    border: none;
+     border: 1px solid black;
+     color: black;
+
+ }
+ #collection2 #collection3:hover{
+    border: 2px solid black;
+    
+ }
+ #text3{
+    height: 300px;
+    width: 100%;
+   
+   margin-top: -30px;
+   position: relative;
+ }
+ #text4{
+position: absolute;
+top: 40%;
+left:40%;
+font-weight: 400;
+ }
+ #text5{
+    position: absolute;
+    top: 58%;
+    left: 35%;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 300;
+    color: rgb(150,150,150);;
+ }
+  #photo{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    gap: 15px;
+    margin-top: -60px;
+    margin-left: 120px;
+ }
+ #photo1{
+   
+         height: 470px;
+        width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  
+   
+ }
+ #photo2{
+    height: 470px;
+    width: 400px;
+    object-fit: cover;  
+ }
+ #photo3{
+    font-weight: 400;
+    text-align: center;
+ }
+ #photo4{
+     font-size: 13px;
+   font-weight: 400;
+   
+    padding-left: 160px;
+   color:black; 
+ }
+ #photo5{
+   
+             height: 470px;
+            width: 400px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px; 
+        
+ }
+ #photo6{
+    height: 470px;
+    width: 400px;
+    object-fit: cover;  
+ }
+ #photo7{
+    font-weight: 400;
+    text-align: center;
+
+ }
+ #photo10{
+    
+    display: flex;
+    gap: 20px;
+    padding-left: 100px;
+ }
+ #photo8{
+    font-size: 13px;
+   font-weight: 400;
+   color:black;
+ }
+ #photo9{
+ font-size: 13px;
+   font-weight: 400;
+color: black   ;
+
+
+ }
+  #bottom{
+    height: 370px;
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    border: 0.50px solid #767676;
+ }
+ #bottom1{
+    height: 500px;
+    width: 25%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-left: 100px;
+    padding-top: 50px;
+ }
+ #bottom2{
+    height: 500px;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-left: 40px;
+    padding-top: 50px;
+ }
+ #bottom3{
+    height: 500px;
+    width: 20%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-left:50px;
+    padding-top:50px;
+ }
+ #bottom4{
+    height: 500px;
+    width: 35%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 50px;
+    padding-left: 100px;
+    
+ }
+ #bottom1 a{
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+
+ }
+ #bottom1 h6{
+    font-size: 12px;
+    font-weight: 400;
+     cursor: pointer;
+ }
+ #bottom1 #bottom5{
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+     
+ }
+ #bottom2 h6{
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+ }
+ #bottom2 a{
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+ }
+ #bottom3 h6{
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+ }
+ #bottom3 a{
+    font-size: 12px;
+    font-weight:400;
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+ }
+ #bottom4 h6{
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+ }
+ #bottom4 #bottom8{
+    font-size: 12px;
+    font-weight: 400;
+    
+ }
+ #bottom4 #bottom9{
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+ }
+ #bottom8 a{
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+ } 
+  #last{
+    width: 100%;
+    height: 270px;
+    
+    display: flex;
+ }
+ #last1{
+    width: 33%;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-left: 100px;
+    padding-top: 50px;
+ }
+ #last2{
+    width: 33%;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-left: 190px;
+    padding-top:100px;
+ }
+ #last3{
+    width: 34%;
+    height: 100%;
+    
+    display: flex;
+    gap: 30px;
+    padding-top: 50px;
+    padding-left: 60px;
+ }
+ #last4 img{
+    height: 15px;
+    width: 25px;
+ }
+ #last1 a{
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    
+ }
+ #last5 h6{
+    font-size: 10px;
+    font-weight: 400;
+ }
+ #last1 h6{
+    font-size: 10px;
+    font-weight: 400;
+
+ }
+ #manish{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+ }
+
+ #last2 h6{
+    font-size: 10px;
+    font-weight: 400;
+ }
+  #manish h6{
+    font-weight: 400;
+    font-size: 10px;
+    
+ }
+ #last3 a{
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+ } 
+  #end{
+    height: 100px;
+    width: 100%;
+    
+   position: relative;
+
+  }
+ #end h2{
+    font-size: 23px;
+    font-weight: 400;
+    letter-spacing: 0.75px;
+    position: absolute;
+    left: 45%;
+    top: 20%;
+ } 
